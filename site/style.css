@@ -1,11 +1,62 @@
 body {
 	background-color: #101820;
-	font-color: #65E6A5;
+	color: #65E6A5;
 	font-family: monospace;
 
 }
 
-container1 {
+#terminal {
+	background-color: #013b4a; 
+	color: #65E6A5;
+	padding: 10px 0px 20px 10px;
+	margin: 0px 50px 0px 50px;
+	height: fit-content;
+}
 
-	font-color: #65E6A5;
+#titlebar {
+	padding: 10px;
+	margin: 50px 50px 0px 50px;
+	background-color: #273336 ; 
+}
+
+#prompt-input {
+	display: flex;
+	gap: 10px;
+}
+
+#input-line {
+	color: white;
+	white-space: nowrap;
+	overflow: hidden;
+	overflow-x: auto;
+	caret-color: #65E6A5;
+	min-width: 0;
+	min-height: 0;
+	flex: 1;
+  	
+}
+
+#input-line:focus{
+	outline: none;
+}
+
+#prompt {
+	flex-shrink: 0; 
+}
+
+#prompt-history{
+	color: #65E6A5;
+	white-space: pre-wrap;	
+}
+
+.command-output{
+	color: #D0D7DE;
+}
+
+.input-line { 
+        color: #65E6A5;
+}
+
+.command{
+	color: white;
 }

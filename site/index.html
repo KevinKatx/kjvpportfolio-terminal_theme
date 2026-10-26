@@ -2,21 +2,22 @@
 <html lang = "en">
 <head>
 	<meta charset = "UTF-8">
+	<meta name = "viewport" content = "width=device-width, initial-scale=1.0">
 	<title>mkdir "Kenneth's Directory"</title>
 	<link rel = "stylesheet" href = "style.css">
 </head>
 <body>
 	<h1>kenneth@portfolio:~</h1>
-	<p>$ whoami</p>
-	<p>kenneth -- software developer</p>
-	<br>
-	<p>$ ls ./projects</p>
-	<p>computer vision/</p>
-	<p>ticketing-dashboard/</p>
+	<div id = "titlebar"> </div>
+	<div id = "terminal">
+		<div id = "prompt-history"></div>
+		<div id = "prompt-input">
+			<div id = "prompt"></div>
+			<div id = "input-line" contenteditable = "true"></div>
+		</div>
+	</div>
 	
-	<p>$ cat ./about.txt</p>
-	<p>Building Software. Learning infrastructure.</p>
-	<p>Solving Problems one commit at a time.</p>	
-	
+	<script src = "script.js" defer></script>
+
 </body>
 </html>
