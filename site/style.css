@@ -36,6 +36,12 @@ body {
   	
 }
 
+#input-line:empty::before{
+	content: attr(data-placeholder);
+	color: gray;
+	pointer-events: none;
+}
+
 #input-line:focus{
 	outline: none;
 }
@@ -50,7 +56,7 @@ body {
 }
 
 .command-output{
-	color: #D0D7DE;
+	color: white;
 }
 
 .input-line { 
@@ -60,3 +66,10 @@ body {
 .command{
 	color: white;
 }
+
+.project-description{
+	max-width:  500px;
+	overflow-wrap: break-word;
+	display: inline-block;
+}
+

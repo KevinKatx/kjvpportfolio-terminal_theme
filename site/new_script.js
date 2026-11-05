@@ -25,7 +25,10 @@ const commands_usage = {
 
 const projects = {
 	Mobile_Inventory_System: function(){
-		return "Mobile Inventory System with ChatBot Integration";
+		const title = "Mobile Inventory System with Chatbot Integration";
+		let description = `Mobile app for monitoring orders and deliveries, with an integrated chatbot (OpenAI API) that answers questions and surfaces insights from stored analytics data ashaskjhak bkafhaks fhkasjfh kajfh akjh kshafkjs .`;
+		let desc_span = `${title}\n<br>	<span class = "project-description">${description}</span>`
+		return desc_span;
 	},
 	Driver_Safety_Mobile_Application: function(){
 		return "Driver Safety Mobile Application";
@@ -38,26 +41,30 @@ const projects = {
 const commands = {
 	help(args = "noargs") {
 		const helpDict = {
-			about: "This shows my personal information",
-			skills: "Displays my skills and proficiency",
-			projects: "Displays projects and systems used",
-			clear: "Clears the terminal"
+			about: "Display Personal Information",
+			skills: "Displays technical skills and technologies",
+			projects: "Lists completed projects",
+			clear: "Clear the terminal screen",
+			help: "Display this help message"
 		};
 		const dict_length = Object.keys(helpDict).length;
 		const keys = Object.keys(helpDict);
 		const values = Object.values(helpDict);
 		let output = "Invalid Arguments";
 		if (args === "noargs"){
-			output = "available commands for use: \n";
+			output = "KENNETH'S PORTFOLIO — COMMAND REFERENCE \nUsage:\n	command [arguments]\n\nAvailable Commands:\n";
 			
 			for(const [key, value] of Object.entries(helpDict)){
 				output += `	${key}`.padEnd(10) + `--${value}`.padEnd(60) + "\n";
 			};
+			output += "Examples:\n  projects\n  skills\n  help -usage\n\nTip:\n  Use 'projects' to explore my development work.\n";
 		} else if (args === "-usage"){
 			output = "[] --> optional   {} --> required\n\nUsage:"
 			for(const[key, value] of Object.entries(commands_usage)){
 				output += commands_usage[key]();	
 			};
+		} else {
+			output = "Invalid arguments.\n"
 		}
 		return output; 
 	},
@@ -69,7 +76,8 @@ const commands = {
 		const keys = Object.keys(projects);
 		if (project_name == "noname"){
 			for(const [key, value] of Object.entries(projects)){
-				output += `${key}`.padStart(10) + '\n';			
+				let key_spaced = key.replaceAll("_"," ") 
+				output += `${key_spaced}`.padStart(10) + '\n';			
 			}
 			return output;
 		}else{
@@ -79,11 +87,7 @@ const commands = {
 	}
 };
 
-
-
-
-
-
+//Terminal Append Functions
 function terminalCall(user, working_directory, command_input , command_output){
 	let span = document.createElement("span")
 	let span2 = document.createElement("span")
@@ -95,7 +99,7 @@ function terminalCall(user, working_directory, command_input , command_output){
 		span.classList.add("input-line");
 		prompthistory_Element.appendChild(span);
 		console.log(command_input);
-		span2.textContent = `${command_input}\n`;
+		span2.innerHTML = `${command_input}\n`;
 		span2.classList.add("command");
 		prompthistory_Element.appendChild(span2);
 	} else {
@@ -105,7 +109,7 @@ function terminalCall(user, working_directory, command_input , command_output){
 		span2.textContent = `${command_input}\n`;
 		span2.classList.add("command");
 		prompthistory_Element.appendChild(span2);
-		span3.textContent = `${command_output}\n`;
+		span3.innerHTML = `${command_output}`;
 		span3.classList.add("command-output");
 		prompthistory_Element.appendChild(span3);
 	}
@@ -122,14 +126,26 @@ function parser(input){
 	const args = command_line.slice(1);
 	
 	if (!commands[commandName]) {
-	        return `Command not found: "${commandName}". Type 'help' for a list of available commands.`;
+	        return `Command not found: "${commandName}". Type 'help' for a list of available commands.\n`;
 	 }
 
 	let command_output = "";
 
-	if (args.length > 0 ){
+	if (args.length == 1 ){
 		command_output = commands[commandName](args[0]);
 		console.log(args[0])
+	// } else if (args.length > 1) {
+	// 	command_output = `Too many arguments for command: ${commandName}.`	
+	} else if (commandName === "projects" && args.length > 1){
+		let projName = "";
+		for(i = 0;i < args.length;i++){
+			if(i === args.length - 1 ){
+				projName += args[i]
+			} else {
+				projName += args[i] + "_";
+			}	
+		};
+		command_output = commands[commandName](projName);
 	} else {
 		command_output = commands[commandName]();
 	}
@@ -152,6 +168,7 @@ document.addEventListener('keydown', (event) => {
 	}
 
 })
+
 
 
 
