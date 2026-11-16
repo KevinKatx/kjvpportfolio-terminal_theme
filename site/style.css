@@ -8,15 +8,22 @@ body {
 #terminal {
 	background-color: #013b4a; 
 	color: #65E6A5;
-	padding: 10px 0px 20px 10px;
+	padding: 10px 0px 10px 10px;
 	margin: 0px 50px 0px 50px;
-	height: fit-content;
+	height: 700px;
+	overflow-y: auto;
+	overflow-x: hidden;
+	overscroll-behavior: none;
 }
 
 #titlebar {
 	padding: 10px;
 	margin: 50px 50px 0px 50px;
 	background-color: #273336 ; 
+	justify-content: center;
+	align-items: center;
+	gap: 850px;
+	display: flex;
 }
 
 #prompt-input {
@@ -68,8 +75,75 @@ body {
 }
 
 .project-description{
-	max-width:  500px;
+	width: 300px;
 	overflow-wrap: break-word;
 	display: inline-block;
+	padding-left: 20px; 
+	text-align: justify;
 }
 
+.project-overview{
+	width: 500px;
+	overflow-wrap: break-word;
+	display: inline-block;
+	padding-left: 20px; 
+	text-align: justify;
+	line-height: 1.5;
+}
+
+.project-overview:has(span){
+	width: 400px;
+	overflow-wrap: break-word;
+	display: inline-block;
+	padding-left: 20px; 
+	text-align: justify;
+	line-height: 1.5;
+}
+
+.project-cont{
+	padding: 5px 0px 0px 25px;
+	line-height: 1.5;
+}
+
+.media-cont{
+	display: grid;
+	grid-template-columns: auto auto auto;
+	width: 400px;
+}
+
+
+.media-cont div{
+	background-color: black;
+	padding: 50px 100px;
+}
+
+.skillsGridCont{
+	display: grid;
+	grid-template-columns: auto auto auto;
+	width: 200px;
+}
+
+.skillsGridCont span{
+	text-align: left;
+	padding: 5px 20px;
+}
+
+.blinking-circle{
+	width: 15px;
+	height: 15px;
+	background-color: #FFFF33;
+	border-radius: 50%;
+	animation: blink 1s infinite;
+}
+
+@keyframes blink {
+	0%{
+		opacity: 1;
+	}
+	50%{
+		opacity: 0;
+
+	100%{
+		opacity: 1;
+	}
+}
