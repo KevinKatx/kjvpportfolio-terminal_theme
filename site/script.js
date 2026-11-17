@@ -46,6 +46,20 @@ const projectsDict = {
        			"Implementing a dedicated ChatViewModel to manage chatbot interactions and application state, providing a structured way to handle conversational functionality."
        			]
         },
+        media: [
+            "Screenshot From 2026-11-16 19-22-11.png",
+            "Screenshot From 2026-11-16 19-24-20.png",
+            "Firefly_RemoveBackground.png",
+            "Screenshot From 2026-11-16 19-25-51-Picsart-BackgroundRemover.png",
+            "Screenshot From 2026-11-16 19-19-56(1).png",
+            "Screenshot From 2026-11-16 19-23-55.png",
+            "Screenshot From 2026-11-16 19-24-04.png",
+            "Screenshot From 2026-11-16 19-20-46.png",
+            "Screenshot From 2026-11-16 19-23-07.png",
+            "Screenshot From 2026-11-16 19-24-50.png",
+            "Screenshot From 2026-11-16 19-23-27.png",
+            "Screenshot From 2026-11-16 19-22-28.png"
+	  	],
         commandCall: "projects mobile_inventory",
         fulldetails: function() {
 			const overview = "KCO FoodStop is an Android application designed to streamline food business operations " +
@@ -68,7 +82,7 @@ const projectsDict = {
 
        		
         	
-        	let output = projDictOutput(this, overview, this.stack, keyFeats, implementation, this.challANDsol, this.contribution);
+        	let output = projDictOutput(this, overview, this.stack, this.challANDsol, this.contribution, this.media, keyFeats, implementation);
 
         
         	
@@ -98,7 +112,7 @@ const projectsDict = {
 };
 
 //Functions used to produce detailed outputs for projects command
-function projDictOutput(object, overview, stack, keyFeats, implementation, challANDsol, contribution){
+function projDictOutput(object, overview, stack, challANDsol, contribution, media, keyFeats, implementation){
 		let output = `PROJECT INFORMATION\n`+
         				`${"=".repeat(100)}\n`;
 
@@ -117,7 +131,7 @@ function projDictOutput(object, overview, stack, keyFeats, implementation, chall
 
 		output += `<span class = "project-overview">${techSort(stack)}</span>\n<br>`;
 		output += `<br>KEY FEATURES\n`
-				+ `${"-".repeat(100)}`
+				+ `${"-".repeat(100)}\n`
 				+ `<span class = "project-overview">${featStack(keyFeats)}</span>\n<br>`;
 
 		output += `IMPLEMENTATION\n`
@@ -136,7 +150,8 @@ function projDictOutput(object, overview, stack, keyFeats, implementation, chall
 		output += `PROJECT MEDIA\n`
 				+ `${"-".repeat(100)}\n`
 				+`<div class = "media-cont">`
-				+`</div>`
+				+`${projectMediaoutput(media)}`
+				+`</div>`;
        	
        	return output;
 };
@@ -144,10 +159,10 @@ function projDictOutput(object, overview, stack, keyFeats, implementation, chall
 
 function projectMediaoutput(imageMedia){
 	let output = "";
-
-	for (cont [key, value] of Object.entries(ImageMedia)){
-		output += `<img src="${key}" alt "${value}">`;
-	}
+	
+	for (let i = 0; i < imageMedia.length; i++){
+		output += `<img src="mobile_inventory/${imageMedia[i]}" alt = "Image Number ${i}">\n`;
+	};
 
 	return output;
 }

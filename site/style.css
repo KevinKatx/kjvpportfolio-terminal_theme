@@ -20,10 +20,17 @@ body {
 	padding: 10px;
 	margin: 50px 50px 0px 50px;
 	background-color: #273336 ; 
-	justify-content: center;
+	justify-content: space-between;
 	align-items: center;
-	gap: 850px;
+	gap: 65vw;
 	display: flex;
+}
+
+#titlebar > div:title{
+	min-width: 0;
+	overflow: hidden;
+	white-space: no-wrap;
+	text-overflow: ellipsis;
 }
 
 #prompt-input {
@@ -112,9 +119,10 @@ body {
 }
 
 
-.media-cont div{
-	background-color: black;
-	padding: 50px 100px;
+.media-cont img{
+	 width: 200px;
+ 	 height: 200px;
+ 	 object-fit: cover;
 }
 
 .skillsGridCont{
@@ -129,9 +137,11 @@ body {
 }
 
 .blinking-circle{
+	min-width: 0;
 	width: 15px;
 	height: 15px;
 	background-color: #FFFF33;
+	flex-shrink: 0;
 	border-radius: 50%;
 	animation: blink 1s infinite;
 }
