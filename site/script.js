@@ -14,6 +14,7 @@ prompt_Element.textContent = `${user}:${working_directory}$ `;
 //Command Maps and Registry
 const projectsDict = {
 	mobile_inventory: {
+		id: "mobile_inventory",
         title: "KCO FoodStop (Mobile Inventory System with Chatbot Integration)",
         type: "Mobile Application",
         stack: ["Kotlin", "Jetpack Compose", "PHP", "MySQL"],
@@ -47,18 +48,19 @@ const projectsDict = {
        			]
         },
         media: [
-            "Screenshot From 2026-11-16 19-22-11.png",
-            "Screenshot From 2026-11-16 19-24-20.png",
-            "Firefly_RemoveBackground.png",
-            "Screenshot From 2026-11-16 19-25-51-Picsart-BackgroundRemover.png",
-            "Screenshot From 2026-11-16 19-19-56(1).png",
-            "Screenshot From 2026-11-16 19-23-55.png",
-            "Screenshot From 2026-11-16 19-24-04.png",
-            "Screenshot From 2026-11-16 19-20-46.png",
-            "Screenshot From 2026-11-16 19-23-07.png",
-            "Screenshot From 2026-11-16 19-24-50.png",
-            "Screenshot From 2026-11-16 19-23-27.png",
-            "Screenshot From 2026-11-16 19-22-28.png"
+            "trimmed-Screenshot From 2026-11-16 19-24-20.png",
+		    "trimmed-Screenshot From 2026-11-16 19-25-51-Picsart-BackgroundRemover.png",
+		    "trimmed-Screenshot From 2026-11-16 19-24-04.png",
+		    "trimmed-Screenshot From 2026-11-16 19-23-07.png",
+		    "trimmed-Screenshot From 2026-11-16 19-24-50.png",
+		    "trimmed-Screenshot From 2026-11-16 19-22-28.png",
+		    "trimmed-Screenshot From 2026-11-16 19-23-27.png",
+		    "trimmed-Screenshot From 2026-11-16 19-23-55.png",
+		    "trimmed-Screenshot From 2026-11-16 19-19-56(1).png",
+		    "trimmed-Firefly_RemoveBackground.png",
+		    "trimmed-Screenshot From 2026-11-16 19-22-11.png",
+		    "trimmed-Screenshot From 2026-11-16 19-20-46.png"
+
 	  	],
         commandCall: "projects mobile_inventory",
         fulldetails: function() {
@@ -82,14 +84,15 @@ const projectsDict = {
 
        		
         	
-        	let output = projDictOutput(this, overview, this.stack, this.challANDsol, this.contribution, this.media, keyFeats, implementation);
-
+        	let output = projDictOutput(this, this.id, overview, this.stack, this.challANDsol, this.contribution, this.media, keyFeats, implementation);
+			
         
         	
         	return output;
         }
 	},
 	safe_drive: {
+		id: "safe_drive",
 		title: "SafeDrive (Driver Safety Application)",
 		type: "Mobile Application",
 		stack: ["HTML", "CSS", "Javascript", "Apache Cordova"],
@@ -100,6 +103,7 @@ const projectsDict = {
         }
 	},
 	cybersecurity_evaluation: {
+		id: "cybersecurity_evaluation",
 		title: "Cybersecurity Evaluation Web App",
 		type: "Web Application",
 		stack: ["PHP", "HTML", "SQL"],
@@ -112,7 +116,7 @@ const projectsDict = {
 };
 
 //Functions used to produce detailed outputs for projects command
-function projDictOutput(object, overview, stack, challANDsol, contribution, media, keyFeats, implementation){
+function projDictOutput(object, id, overview, stack, challANDsol, contribution, media, keyFeats, implementation){
 		let output = `PROJECT INFORMATION\n`+
         				`${"=".repeat(100)}\n`;
 
@@ -150,18 +154,21 @@ function projDictOutput(object, overview, stack, challANDsol, contribution, medi
 		output += `PROJECT MEDIA\n`
 				+ `${"-".repeat(100)}\n`
 				+`<div class = "media-cont">`
-				+`${projectMediaoutput(media)}`
-				+`</div>`;
+				+`${projectMediaoutput(media, id)}`
+				+`</div><br>`;
        	
        	return output;
 };
 
 
-function projectMediaoutput(imageMedia){
+function projectMediaoutput(imageMedia, title){
 	let output = "";
-	
+	let img = "";
 	for (let i = 0; i < imageMedia.length; i++){
-		output += `<img src="mobile_inventory/${imageMedia[i]}" alt = "Image Number ${i}">\n`;
+		img = `'${title}/${imageMedia[i]}'`;
+		output += `<div id = "img${i}" class = "media-item">`
+				+ `<img src="${title}/${imageMedia[i]}" alt = "Image Number ${i}" onclick = "openModal('modal', ${img})">`
+				+ `</div>\n`;
 	};
 
 	return output;
@@ -429,12 +436,39 @@ document.addEventListener('keydown', (event) => {
 
 		const terminal = document.getElementById('terminal');
 		terminal.scrollTop = terminal.scrollHeight;
+
+		const cards = document.querySelectorAll('.media-item');
+		const modal = document.querySelector('.modal');
+		cards.forEach(function(card){
+			card.addEventListener('click', function() {
+				const img = card.querySelector('img');
+				console.log('Clicked Source: ', img.src);
+				console.log('Image Description: ', img.alt);
+				
+			    
+				
+			});
+		});
 		
-	}
+	};
 
 })
 
+//Modal Functions
 
+function openModal(modalID, img){
+	let modal = document.getElementById(modalID);
+	modal.style.display = "flex";
+	modal.classList.add("show");
+	modal.innerHTML = `<span class = "close" onclick = "closeModal('modal')">&times;</span><img src='${img}' class = "modal-content" >`;
+}
+
+function closeModal(modalID){
+	let modal = document.getElementById(modalID);
+	modal.classList.remove("show");
+	modal.innerHTML = ``;
+	modal.style.display = "none";
+}
 
 
 
