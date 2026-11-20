@@ -5,21 +5,6 @@ body {
 
 }
 
-body::after {
-    content: "";
-    position: fixed;
-    inset: 0;
-    background: rgba(0, 0, 0, 0.4);
-    opacity: 0;
-    pointer-events: none;
-    transition: opacity 0.3s ease;
-    z-index: 999;
-}
-
-body:has(.media-item:hover)::after {
-    opacity: 1;
-}
-
 #terminal {
 	background-color: #013b4a; 
 	color: #65E6A5;
@@ -31,22 +16,7 @@ body:has(.media-item:hover)::after {
 	overscroll-behavior: none;
 }
 
-#titlebar {
-	padding: 10px;
-	margin: 50px 50px 0px 50px;
-	background-color: #273336 ; 
-	justify-content: space-between;
-	align-items: center;
-	gap: 65vw;
-	display: flex;
-}
 
-#titlebar > div:title{
-	min-width: 0;
-	overflow: hidden;
-	white-space: no-wrap;
-	text-overflow: ellipsis;
-}
 
 #prompt-input {
 	display: flex;
@@ -113,6 +83,119 @@ body:has(.media-item:hover)::after {
   from {transform: scale(0.6);}
   to {transform: scale(1);}
 }
+
+
+
+/*////////Title bar CSS/////// */
+
+#titlebar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+
+    padding: 10px;
+    margin: 50px 50px 0;
+    background-color: #273336;
+    
+    box-sizing: border-box;
+}
+
+#titlebar > div#title {
+    flex: 1 1 auto;
+    min-width: 0;
+
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+
+#COC-cont {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    flex: 0 0 auto;
+    width: auto;
+    gap: 15px;
+
+    white-space: nowrap;
+}
+
+#switch {
+    position: relative;
+    display: inline-block;
+
+    width: 50px;
+    height: 22px;
+
+    flex-shrink: 0;
+}
+
+#switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+#slider-round {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  border-radius: 25px;
+  background-color: #30403c;
+  -webkit-transition: .4s;
+  transition: .4s;
+}
+
+#slider-round:before {
+  position: absolute;
+  content: "";
+  height: 16px;
+  width: 19px;
+  left: 4px;
+  bottom: 3px;
+  border-radius: 25px;
+  background-color: #53fcc7;
+  -webkit-transition: .4s;
+  transition: .4s;
+}
+
+input:checked + #slider-round {
+  background-color: #58fcd3;
+}
+
+input:focus + #slider-round {
+  box-shadow: 0 0 1px #2196F3;
+}
+
+input:checked + #slider-round:before {
+  -webkit-transform: translateX(100%);
+  -ms-transform: translateX(100%);
+  transform: translateX(100%);
+  background-color: #30403c;
+}
+
+@media screen and (max-width: 600px) {
+    #titlebar {
+        margin: 20px 10px 0;
+        gap: 10px;
+    }
+
+    #COC-cont {
+        gap: 8px;
+    }
+
+    #COC-status {
+        font-size: 10px;
+    }
+}
+
+/* //////////////////////////////////// */
 
 
 .close {

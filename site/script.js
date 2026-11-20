@@ -267,7 +267,7 @@ const commands = {
 				output += "\n";
 			};
 		};
-		output += "Examples:\n  projects [project_name]\n  skills\n\nTip:\n  Use 'projects' to explore my development work.\n";
+		output += "Examples:\n  projects [project_name]\n  skills\n\nTip:\n  Use 'projects' to explore my development work.\n<br>";
 		
 		return output; 
 	},
@@ -426,16 +426,33 @@ function parser(input){
 	
 }
 
+
+const COC_toggle = document.getElementById("COC-input");
+const COC_status = document.getElementById("COC-status");
+COC_toggle.addEventListener('change', (event) => {
+	if (event.target.checked){
+		COC_status.textContent = "CLEAR ON COMMAND ENTRY: ON";
+	} else {
+		COC_status.textContent = "CLEAR ON COMMAND ENTRY: OFF";
+	}	
+});
+
+
 document.addEventListener('keydown', (event) => {
 	if (event.key === 'Enter') {
 		event.preventDefault();
 		console.log('Enter key was pressed!');
+		if (COC_status.textContent === "CLEAR ON COMMAND ENTRY: ON") {
+			command_output = parser("clear");
+			terminalCall(user, working_directory, inputline_Element.textContent, command_output);
+		};
 		command_output = parser(inputline_Element.textContent);
 		terminalCall(user, working_directory, inputline_Element.textContent, command_output);
 		inputline_Element.textContent = "";
 
-		const terminal = document.getElementById('terminal');
-		terminal.scrollTop = terminal.scrollHeight;
+		
+		// const terminal = document.getElementById('terminal');
+		// terminal.scrollTop = terminal.scrollHeight;
 
 		const cards = document.querySelectorAll('.media-item');
 		const modal = document.querySelector('.modal');
