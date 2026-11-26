@@ -1,0 +1,67 @@
+{
+	"mobile_inventory": {
+		"id": "mobile_inventory",
+		"title": "KCO FoodStop (Mobile Inventory System with Chatbot Integration)",
+		"details": {
+			"Type": "Mobile Application",
+			"Status": "Completed",
+			"Development": "Team Project",
+			"Date": "February 2025 - March 2025"
+		},
+		"stack": ["Kotlin", "Jetpack Compose", "PHP", "MySQL"],
+		"desc": "Inventory and Order management Application with chatbot integration.",
+		"contribution": [
+			"Developing application screens using Kotlin, and Jetpack Compose",
+			"Working with SQLite, database handlers, and CRUD operations.",
+			"Implementing screen navigation using Navigation Compose.",
+			"Developing the analytics module and its data presentation.",
+			"Integrating the chatbot and managing its interactions through ViewModel."
+		],
+		"challANDsol": {
+			"Database Management": [
+				"Managing application data across multiple modules, including customers, products, orders, deliveries, and promotions, while maintaining consistent database operations.",
+				"Implementing a centralized SQLite database handler through DatabaseHelper to organize database operations and provide a common mechanism for accessing stored information."
+			],
+			"UI and State Management": [
+				"Maintaining consistent UI behavior and displaying updated information when users interact with different application modules.",
+				"Utilizing Jetpack Compose and ViewModel to separate UI responsibilities from application logic and manage application state."
+			],
+			"Application Navigation": [
+				"Organizing navigation between multiple application modules while maintaining a consistent user experience.",
+				"Implementing Navigation Compose to establish structured navigation between screens and centralize navigation management."
+			],
+			"AI Chatbot Integration": [
+				"Integrating an AI-powered chatbot into an existing Android application while allowing it to interact with business-related information.",
+				"Implementing a dedicated ChatViewModel to manage chatbot interactions and application state, providing a structured way to handle conversational functionality."
+			]
+		},
+		"media": [
+			"trimmed-Screenshot From 2026-11-16 19-24-20.png",
+			"trimmed-Screenshot From 2026-11-16 19-25-51-Picsart-BackgroundRemover.png",
+			"trimmed-Screenshot From 2026-11-16 19-24-04.png",
+			"trimmed-Screenshot From 2026-11-16 19-23-07.png",
+			"trimmed-Screenshot From 2026-11-16 19-24-50.png",
+			"trimmed-Screenshot From 2026-11-16 19-22-28.png",
+			"trimmed-Screenshot From 2026-11-16 19-23-27.png",
+			"trimmed-Screenshot From 2026-11-16 19-23-55.png",
+			"trimmed-Screenshot From 2026-11-16 19-19-56(1).png",
+			"trimmed-Firefly_RemoveBackground.png",
+			"trimmed-Screenshot From 2026-11-16 19-22-11.png",
+			"trimmed-Screenshot From 2026-11-16 19-20-46.png"
+		],
+		"links": {
+			"Github": "https://github.com/KevinKatx/OrderTracking_APP.git",
+			"Demo": "https://www.youtube.com/embed/wwxrBsAf1r4?"
+		},
+		"commandCall": "projects mobile_inventory",
+		"fulldetails": {
+			"overview": "KCO FoodStop is an Android application designed to streamline food business operations by providing a centralized platform for managing essential business activities. It aims to simplify the management of customers, products, orders, deliveries, and promotions while providing business analytics to help monitor operations and support decision-making. The application also incorporates a chatbot feature to provide users with an accessible way to retrieve information and insights from stored business data.",
+			"keyFeats": {
+				"Business Management(CRUD)": "Centralizes the management of daily food business operations, allowing administrators to manage customers, food products, orders, deliveries, and promotions.",
+				"Business Analytics": "Provides an overview of business performance through organized data and analytics, helping administrators monitor operations, identify trends, and make informed business decisions.",
+				"AI Chatbot": "Integrates an AI chatbot that allows users to ask questions about business operations and retrieve relevant information and insights from stored business data."
+			},
+			"implementation": "KCO FoodStop was developed as an Android application using Kotlin and Android Studio, with Jetpack Compose and Material 3 for its user interface. The application utilizes Navigation Compose to manage screen transitions and SQLite for local data storage, with database operations handled through a DatabaseHelper implementation.\n<br>\tThe system integrates several management modules, including customer, product, order, delivery, and promotion management, allowing administrators to handle essential food business operations within a centralized platform. It also features a business analytics module that presents stored business information to help monitor operational performance and support decision-making.\n<br>\tAdditionally, the application incorporates an AI-powered chatbot that provides conversational access to business information and analytics. Its implementation utilizes a dedicated ChatViewModel to manage the chatbot's state and interactions within the application."
+		}
+	}
+}

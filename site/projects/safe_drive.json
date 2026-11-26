@@ -1,0 +1,55 @@
+{
+	"safe_drive": {
+		"id": "safe_drive",
+		"title": "SafeDrive (Driver Safety Application)",
+		"details": {
+			"Type": "Mobile Application",
+			"Status": "Completed",
+			"Development": "Team Project",
+			"Date": "April 2025 - May 2025"
+		},
+		"stack": ["HTML", "CSS", "Javascript", "Apache Cordova", "Python", "ONNX Runtime"],
+		"desc": "Mobile Driver Assistance Application with Machine Learning-based Drowsiness Detection, GPS Speed Monitoring, and Navigation.",
+		"contribution": [
+			"Developing and training the machine learning model for driver drowsiness detection using facial features.",
+			"Integrating camera functionality to capture driver input and perform drowsiness detection within the mobile application.",
+			"Implementing GPS-based speed monitoring using location coordinates and the Haversine formula to calculate vehicle speed.",
+			"Developing the alert system with configurable sound and vibration notifications, including user-adjustable alert settings."
+		],
+		"challANDsol": {
+			"Machine Learning and Drowsiness Detection": [
+				"Developing a machine learning-based approach for identifying driver drowsiness using facial features and camera input.",
+				"Training the detection model using a notebook-based workflow and integrating the exported ONNX model into the mobile application through ONNX Runtime."
+			],
+			"Camera Integration and Real-time Processing": [
+				"Integrating camera functionality into the mobile application to capture driver input for drowsiness monitoring.",
+				"Implementing image preprocessing and model inference to process camera frames and determine the driver's current state."
+			],
+			"GPS-based Speed Monitoring": [
+				"Calculating vehicle speed using successive GPS location coordinates while accounting for the distance between recorded positions.",
+				"Implementing the Haversine formula to calculate geographic distance and determine vehicle speed, allowing the application to detect when configured speed limits are exceeded."
+			],
+			"Alert System and Settings": [
+				"Implementing configurable driver notifications to provide feedback when drowsiness or excessive speed is detected.",
+				"Integrating sound and vibration alerts with adjustable volume and notification preferences, while maintaining user settings through local storage."
+			]
+		},
+		"media": [
+			"safeDrive.jpg"
+		],
+		"links": {
+			"nolinks": "http://workingprogress.com"
+		},
+		"commandCall": "projects safe_drive",
+		"fulldetails": {
+			"overview": "SafeDrive is a mobile driver assistance application designed to promote road safety by providing drivers with essential safety and monitoring features. The application incorporates machine learning-based driver drowsiness detection, GPS-based speed monitoring, and map navigation to help drivers remain aware of their driving conditions. It also provides configurable audio and vibration alerts to notify drivers when potential safety concerns are detected.",
+			"keyFeats": {
+				"Driver Drowsiness Detection": "Utilizes camera input and a machine learning model to analyze the driver's facial features and identify signs of drowsiness, providing notifications when a drowsy state is detected.",
+				"GPS-based Speed Monitoring": "Monitors vehicle speed using GPS location data and geographic distance calculations, notifying drivers when their speed exceeds the configured threshold.",
+				"Maps Navigation": "Provides location search and driving route visualization through map integration, allowing users to identify destinations and view available routes.",
+				"Configurable Alert System": "Provides sound and vibration notifications for detected safety concerns, with settings that allow users to customize alert preferences and volume."
+			},
+			"implementation": "SafeDrive was developed as a mobile application using JavaScript, HTML, and CSS, with Apache Cordova providing access to native device functionalities. The application integrates machine learning-based drowsiness detection through an ONNX model, allowing camera input to be processed and classified to determine the driver's state.\n<br>The application also implements GPS-based speed monitoring by calculating geographic distances between successive location coordinates using the Haversine formula. This allows the system to estimate vehicle speed and notify drivers when configured speed thresholds are exceeded.\n<br>Additionally, SafeDrive incorporates map navigation using Leaflet.js and OpenStreetMap, providing location search and route visualization. Its alert system integrates configurable sound and vibration notifications, allowing users to customize how the application responds to detected safety concerns."
+		}
+	}
+}

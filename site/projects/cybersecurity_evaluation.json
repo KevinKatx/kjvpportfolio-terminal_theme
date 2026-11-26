@@ -1,0 +1,13 @@
+{
+	"cybersecurity_evaluation": {
+			"id": "cybersecurity_evaluation",
+			"title": "Cybersecurity Evaluation Web App",
+			"type": "Web Application",
+			"stack": ["PHP", "HTML", "SQL"],
+			"desc": "Web Application designed to include interactive questionnaires and simulated cybersecurity environments to evaluate employee cybersecurity awareness.",
+			"commandCall": "projects cybersecurity_evaluation",
+			"fulldetails": {
+	        	"WIP":"work-in-progress"
+	        }
+		}
+}

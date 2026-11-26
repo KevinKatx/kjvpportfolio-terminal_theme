@@ -6,14 +6,20 @@ body {
 }
 
 #terminal {
-	background-color: #013b4a; 
-	color: #65E6A5;
-	padding: 10px 0px 10px 10px;
-	margin: 0px 50px 0px 50px;
-	height: 700px;
-	overflow-y: auto;
-	overflow-x: hidden;
-	overscroll-behavior: none;
+	background-color: #013b4a;
+    color: #65E6A5;
+
+    padding: 10px;
+    width: 95%;
+    box-sizing: border-box;
+
+    height: 80vh;
+    min-height: 0;
+
+	margin: auto;
+    overflow-y: auto;
+    overflow-x: hidden;
+    overscroll-behavior: none;
 }
 
 
@@ -94,11 +100,13 @@ body {
     align-items: center;
     gap: 20px;
 
-    padding: 10px;
-    margin: 50px 50px 0;
-    background-color: #273336;
-    
+    width: 95%;
     box-sizing: border-box;
+
+    margin: auto;
+    padding: 10px;
+
+    background-color: #273336;
 }
 
 #titlebar > div#title {
@@ -176,7 +184,7 @@ input:focus + #slider-round {
 input:checked + #slider-round:before {
   -webkit-transform: translateX(100%);
   -ms-transform: translateX(100%);
-  transform: translateX(100%);
+  transform: translateX(130%);
   background-color: #30403c;
 }
 
