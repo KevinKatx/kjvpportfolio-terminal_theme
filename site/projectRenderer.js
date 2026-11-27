@@ -1,4 +1,4 @@
-import { techSkills } from './main.js';
+import { techSkills, openModal, closeModal } from './main.js';
 
 
 export function projDictOutput(object, overview, keyFeats, implementation){
@@ -69,7 +69,7 @@ function projectMediaoutput(imageMedia, title){
 	for (let i = 0; i < imageMedia.length; i++){
 		img = `'${title}/${imageMedia[i]}'`;
 		output += `<div id = "img${i}" class = "media-item">`
-				+ `<img src="${title}/${imageMedia[i]}" alt = "Image Number ${i}" onclick = "openModal('modal', ${img})">`
+				+ `<img src="images/${title}/${imageMedia[i]}" alt = "Image Number ${i}" data-image="images/${title}/${imageMedia[i]}">`
 				+ `</div>\n`;
 	};
 
@@ -130,3 +130,13 @@ function featStack(keyFeats){
 
 	return output;
 };
+
+document.addEventListener('click', (event) => {
+	if (event.target.matches('.media-item img')){
+		const imagePath = event.target.dataset.image;
+		openModal('modal', imagePath);
+		console.log('Image Clicked!');
+	} else if (event.target.matches('.close')){
+		closeModal('modal');
+	}
+});

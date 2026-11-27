@@ -204,14 +204,14 @@ async function loadprojectJSONfiles() {
 
 
 //Modal Functions
-function openModal(modalID, img){
+export function openModal(modalID, img){
 	let modal = document.getElementById(modalID);
 	modal.style.display = "flex";
 	modal.classList.add("show");
-	modal.innerHTML = `<span class = "close" onclick = "closeModal('modal')">&times;</span><img src='${img}' class = "modal-content" >`;
+	modal.innerHTML = `<span class = "close">&times;</span><img src='${img}' class = "modal-content" >`;
 }
 
-function closeModal(modalID){
+export function closeModal(modalID){
 	let modal = document.getElementById(modalID);
 	modal.classList.remove("show");
 	modal.innerHTML = ``;
