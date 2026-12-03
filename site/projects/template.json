@@ -1,0 +1,46 @@
+{
+	"project_template": {
+		"id": "",
+		"title": "",
+		"details": {
+			"Type": "",
+			"Status": "",
+			"Development": "",
+			"Date": ""
+		},
+		"stack": [""],
+		"desc": "",
+		"contribution": [
+			"contrib1",
+			"contrib2"
+		],
+		"challANDsol": {
+			"Challengetitle1": [
+				"challenge1",
+				"solution1"
+			],
+			"Challengetitle2": [
+				"challenge2",
+				"solution2"
+			],
+		},
+		"media": [
+			"imag1.jpg",
+			"image2.jpg",
+		],
+		"links": {
+			"Github": "https://github.com",
+			"Documentation":"https://www.google.com"
+			"Demo": "https://www.youtube.com/embed/wwxrBsAf1r4?"
+		},
+		"commandCall": "projects <project_name>",
+		"fulldetails": {
+			"overview": "",
+			"keyFeats": {
+				"Feature1": "",
+				"Feature2": ""
+			},
+			"implementation": ""
+		}
+	}
+}

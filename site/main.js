@@ -160,7 +160,7 @@ export const commands = {
 		const newDict = await loadprojectJSONfiles();
 		for (const [key, value] of Object.entries(newDict)){
 			output+= `\n[${i}]${"-".repeat(40)}<div class="project-cont">`.padEnd(10) + '<span class = "color: ">' + newDict[key]["title"] + "\n";
-			output+= `Type: `.padEnd(10) + newDict[key]["type"] + "\n";
+			output+= `Type: `.padEnd(10) + newDict[key]["details"]["Type"] + "\n";
 			output+= `Stack: `.padEnd(10) + newDict[key]["stack"] + "\n";
 			output+= `Description:\n<span class="project-description">`.padEnd(10) + newDict[key]["desc"] + "</span>\n";
 			output+= `\nCommand: `.padEnd(10) + newDict[key]["commandCall"] + "</div>\n";

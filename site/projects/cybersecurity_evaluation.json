@@ -1,13 +1,46 @@
 {
 	"cybersecurity_evaluation": {
-			"id": "cybersecurity_evaluation",
-			"title": "Cybersecurity Evaluation Web App",
-			"type": "Web Application",
-			"stack": ["PHP", "HTML", "SQL"],
-			"desc": "Web Application designed to include interactive questionnaires and simulated cybersecurity environments to evaluate employee cybersecurity awareness.",
-			"commandCall": "projects cybersecurity_evaluation",
-			"fulldetails": {
-	        	"WIP":"work-in-progress"
-	        }
+		"id": "cybersecurity_evaluation",
+		"title": "Cybersecurity Evaluation Web App",
+		"details": {
+			"Type": "Web Application",
+			"Status": "Completed",
+			"Development": "Team Project",
+			"Date": "February 2025 - March 2025"
+		},
+		"stack": ["PHP", "HTML", "SQL"],
+		"contribution": [
+			"Responsible for the MySQL Database implementation",
+			"Responsible for implementing both the questionnaires and simulated cybersecurity environment",
+			"Responsible for the the implementation of the RESTful API"
+		],
+		"challANDsol": {
+			"Challengetitle1": [
+				"challenge1",
+				"solution1"
+			],
+			"Challengetitle2": [
+				"challenge2",
+				"solution2"
+			]
+		},
+		"media": [
+			"imag1.jpg",
+			"image2.jpg"
+		],
+		"links": {
+			"Github": "https://github.com",
+			"Documentation":"https://www.google.com",
+			"Demo": "https://www.youtube.com/embed/wwxrBsAf1r4?"
+		},
+		"commandCall": "projects cybersecurity_evaluation",
+		"fulldetails": {
+			"overview": "",
+			"keyFeats": {
+				"Feature1": "",
+				"Feature2": ""
+			},
+			"implementation": ""
 		}
+	}
 }

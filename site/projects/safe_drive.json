@@ -38,7 +38,7 @@
 			"safeDrive.jpg"
 		],
 		"links": {
-			"nolinks": "http://workingprogress.com"
+			"Github": "https://github.com/KevinKatx/SafeDrive.git"
 		},
 		"commandCall": "projects safe_drive",
 		"fulldetails": {
