@@ -13,7 +13,7 @@ export function projDictOutput(object, overview, keyFeats, implementation){
        		+ `PROJECT DETAILS\n` + `${"-".repeat(100)}\n`
        		+ `<span class = "project-overview">`;
        for (const [key, value] of Object.entries(object.details)){
-       		output += `${key}`.padEnd(30) + `${value}\n`;
+       		output += `${key}:`.padEnd(30) + `${value}\n`;
        };
        	output += `</span>\n<br>`;
 

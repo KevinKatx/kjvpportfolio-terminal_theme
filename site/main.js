@@ -91,10 +91,16 @@ export const commands = {
 		const aboutMe = "<span class='project-description'>An aspiring software developer interensted in building practical applications" + 
 						"and exploring the intersection of software development, machine learning, and infrastructure</span>\n";
 		const status = "Available for Opportunities";
+		const contacts = {"Contact No.":"+639471999915","Email":"kenjibossing@gmail.com"};
 
 		let output = "\n";
 
 		output += `USER INFORMATION\n${"-".repeat(40)}\n` + `${name}${role}${location}<br><br>`;
+		output += `CONTACT INFORMATION\n${"-".repeat(40)}\n<span class = 'project-description'>`;
+		for (const [key, value] of Object.entries(contacts)){
+			output += `${key}`.padEnd(15) +`: ${value}\n`; 
+		};
+		output +=`</span>\n<br><br>`
 		output += `ABOUT ME\n${"-".repeat(40)}\n` + `${aboutMe}<br><br>`;
 		output += `CURRENT INTERESTS\n${"-".repeat(40)}\n`;
 		for(let i = 0;i<interests.length; i++){

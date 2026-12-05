@@ -295,15 +295,23 @@ input:checked + #slider-round:before {
 	z-index: 1000;
 }
 
-.media-item:hover img{
-	position: absolute;
-	transform: scale(1.1);
-	object-fit: none;
-	top: 0;
-	left: 0;
-	width: 200px;
-	height: auto;
-	object-fit: contain;
+.media-item:hover img {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: auto;
+    height: auto;
+
+    max-width: min(80vw, 600px);
+    max-height: 80vh;
+
+    object-fit: contain;
+    z-index: 1000;
+}
+
+.media-item:hover img {
+    transform: scale(0.8);
 }
 
 .skillsGridCont{

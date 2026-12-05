@@ -25,8 +25,16 @@
 			]
 		},
 		"media": [
-			"imag1.jpg",
-			"image2.jpg"
+			"canvas10.png",
+			"canvas2.png",
+			"canvas8.png",
+			"canvas9.png",
+			"canvas.png",
+			"canvas7.png",
+			"canvas5.png",
+			"canvas3.png",
+			"canvas6.png",
+			"canvas4.png"
 		],
 		"links": {
 			"Github": "https://github.com",
