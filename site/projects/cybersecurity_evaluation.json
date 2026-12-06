@@ -1,54 +1,65 @@
 {
-	"cybersecurity_evaluation": {
-		"id": "cybersecurity_evaluation",
-		"title": "Cybersecurity Evaluation Web App",
-		"details": {
-			"Type": "Web Application",
-			"Status": "Completed",
-			"Development": "Team Project",
-			"Date": "February 2025 - March 2025"
-		},
-		"stack": ["PHP", "HTML", "SQL"],
-		"contribution": [
-			"Responsible for the MySQL Database implementation",
-			"Responsible for implementing both the questionnaires and simulated cybersecurity environment",
-			"Responsible for the the implementation of the RESTful API"
-		],
-		"challANDsol": {
-			"Challengetitle1": [
-				"challenge1",
-				"solution1"
-			],
-			"Challengetitle2": [
-				"challenge2",
-				"solution2"
-			]
-		},
-		"media": [
-			"canvas10.png",
-			"canvas2.png",
-			"canvas8.png",
-			"canvas9.png",
-			"canvas.png",
-			"canvas7.png",
-			"canvas5.png",
-			"canvas3.png",
-			"canvas6.png",
-			"canvas4.png"
-		],
-		"links": {
-			"Github": "https://github.com",
-			"Documentation":"https://www.google.com",
-			"Demo": "https://www.youtube.com/embed/wwxrBsAf1r4?"
-		},
-		"commandCall": "projects cybersecurity_evaluation",
-		"fulldetails": {
-			"overview": "",
-			"keyFeats": {
-				"Feature1": "",
-				"Feature2": ""
-			},
-			"implementation": ""
-		}
-	}
+    "cybersecurity_evaluation": {
+        "id": "cybersecurity_evaluation",
+        "title": "Cybersecurity Evaluation Web App - Haniku's Resort",
+        "details": {
+            "Type": "Web Application",
+            "Status": "Completed",
+            "Development": "Team Project",
+            "Date": "February 2025 - March 2025"
+        },
+        "stack": [
+            "PHP",
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "MySQL",
+            "REST API Integration"
+        ],
+        "desc": "A web-based cybersecurity awareness evaluation platform developed for Haniku's Resort, featuring interactive questionnaires and simulated cybersecurity environments to assess employee awareness and understanding of cybersecurity best practices.",
+        "contribution": [
+            "Designed and implemented the MySQL database structure for storing evaluation data and questionnaire responses.",
+            "Developed the interactive cybersecurity awareness questionnaires and simulated cybersecurity environment.",
+            "Implemented RESTful API endpoints to facilitate communication between the application components.",
+            "Contributed to the development of the web application's cybersecurity evaluation functionality."
+        ],
+        "challANDsol": {
+            "Evaluating Cybersecurity Awareness": [
+                "Traditional questionnaires alone may not effectively demonstrate how employees respond to cybersecurity-related situations.",
+                "Implemented a combination of interactive questionnaires and simulated cybersecurity environments to provide a more engaging and practical approach to evaluating employee cybersecurity awareness."
+            ],
+            "Database Management and Integration": [
+                "Managing evaluation responses and application data required a structured approach to data storage and communication between application components.",
+                "Implemented a MySQL database and RESTful API to organize evaluation data and facilitate communication between different parts of the application."
+            ]
+        },
+        "media": [
+            "canvas10.png",
+            "canvas2.png",
+            "canvas8.png",
+            "canvas9.png",
+            "canvas.png",
+            "canvas7.png",
+            "canvas5.png",
+            "canvas3.png",
+            "canvas6.png",
+            "canvas4.png"
+        ],
+        "links": {
+            "Github": "",
+            "Documentation": "",
+            "Demo": "https://www.youtube.com/embed/wwxrBsAf1r4?"
+        },
+        "commandCall": "projects cybersecurity_evaluation",
+        "fulldetails": {
+            "overview": "The Cybersecurity Evaluation Web App is a web-based application developed for Haniku's Resort to assess employee cybersecurity awareness. The application utilizes interactive questionnaires and simulated cybersecurity environments to evaluate how employees understand and respond to various cybersecurity-related situations.",
+            "keyFeats": {
+                "Interactive Cybersecurity Questionnaires": "Provides employees with questionnaires designed to assess their understanding of cybersecurity concepts and best practices.",
+                "Simulated Cybersecurity Environment": "Provides an interactive environment where employees can experience simulated cybersecurity situations and demonstrate their awareness.",
+                "Database Management": "Utilizes MySQL to store and manage application data and evaluation responses.",
+                "RESTful API Integration": "Enables communication between application components through RESTful API endpoints."
+            },
+            "implementation": "The application was developed using PHP, HTML, CSS, JavaScript, and MySQL. PHP was utilized for server-side functionality and RESTful API implementation, while MySQL handled database management and storage. The frontend provided an interactive interface for employees to complete cybersecurity questionnaires and interact with simulated cybersecurity environments."
+        }
+    }
 }

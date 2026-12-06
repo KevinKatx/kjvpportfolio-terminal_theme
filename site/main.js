@@ -43,7 +43,7 @@ export const projectsDict = {
 //Functions used to produce detailed outputs for projects command
 
 export const techSkills = {
-	"Languages": ["Python", "Java", "C++", "Javascript", "PHP", "SQL", "Kotlin"],
+	"Languages": ["Python", "Java", "C++", "JavaScript", "PHP", "SQL", "Kotlin"],
 	"Frameworks & Libraries": ["PyTorch", "Ultralytics YOLOv8", "Ultralytics YOLO11", "OpenCV", "Jetpack Compose", "ONNX Runtime"],
 	"Web & Mobile Development": ["HTML", "CSS", "Android", "REST API Integration", "Apache Cordova"],
 	"Database": ["MySQL", "SQLite"],
@@ -223,8 +223,6 @@ export function closeModal(modalID){
 	modal.innerHTML = ``;
 	modal.style.display = "none";
 }
-
-
 
 
 
